@@ -34,7 +34,7 @@ The Baby Shulker shoots haphazard bullets that inflict the Volatile Leviation ef
 The Baby Skeleton spawns with a random potion effect (nausea, poison, wither, blindness, or slowness) inflicting it and its arrows. The effect that the Baby Skeleton has can be seen by the colored particles it and its arrows give off. You will be inflicted with its effect if you attack the skeleton or if you touch one of its arrows.   
 ![](https://i.gyazo.com/efb45f303cac3aee7d56b31c17483524.png)  
 # Baby Snow Golem: Freezing Effect
-The Baby Snow Golem can create a snow layer beneath it like the Vanilla Snow Golem, but it freezes any water that it steps on as well. The snowballs that the Baby Snow Golem throws also have a freezing effect on impact that gives a slowness effect.  
+The Baby Snow Golem can be spawned by placing a pumpkin on top of a snow block. It can create a snow layer beneath it like the Vanilla Snow Golem, but it freezes any water that it steps on as well. The snowballs that the Baby Snow Golem throws also have a freezing effect on impact that gives a slowness effect.  
 ![](https://i.gyazo.com/4af9619ce13725cc4b4c12303fb55841.png)  
 # Baby Spider: Cobweb
 The Baby Spider can also spawn a cobweb on you to keep you from running away! The cobweb will disappear over time or can be broken with a sword or shears.   
@@ -46,7 +46,7 @@ The Baby Squid will release a puff of ink, that will blind anyone that swims in 
 No witch is complete without her faithful black cat companion, right? The Baby Witch will spawn a black Baby Ocelot that will follow it and attack any player that gets too close.   
 ![](https://i.gyazo.com/a3a1201e01446bb46de9789e7241ee44.png)  
 # Baby Wither: Easy Nether Stars! (Not Quite)
-The Baby Wither can be spawned by placing a Wither Skull on top of a block of Soul Sand. Since it only takes one skull to summon it, the Baby Wither will not always drop a Nether Star. If it doesn't, it will drop another Wither Skull instead. The Baby Wither's attack will explode into smaller wither particles on impact. During the Baby Wither's armored phase, not only do arrows not hurt it, but it will also deflect them right back at you!   
+The Baby Wither can be spawned by placing a Wither Skull on top of a block of soul sand. Since it only takes one skull to summon it, the Baby Wither will not always drop a Nether Star. If it doesn't, it will drop another Wither Skull instead. The Baby Wither's attack will explode into smaller wither particles on impact. During the Baby Wither's armored phase, not only do arrows not hurt it, but it will also deflect them right back at you!   
 ![](https://i.gyazo.com/df70dbb79019a904f9eb527f9ee624fe.png)  
 # Baby Wither Skeleton: The Wither Skull Guardian
 The Baby Wither Skeleton has had enough with players always trying to steal its Wither Skull, so it will run away from players as fast as its little legs can take it. The Baby Wither Skeleton will use the magic of the Wither Skull to damage and escape from any pursuing players. If you do manage to find and defeat one, they have a much higher drop rate of their Wither Skull than their Vanilla Wither Skeleton counterparts.   
