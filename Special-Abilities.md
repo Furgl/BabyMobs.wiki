@@ -28,7 +28,7 @@ Baby Iron Golems spawn normally in villages or can be spawned by placing a pumpk
 The Baby Ocelot spawns accompanying a Baby Witch. The Baby Ocelot will follow the Baby Witch and will attack any players that get too close. The Baby Ocelot is also immune to any potions that a Witch throws.  
 ![](https://i.gyazo.com/a3a1201e01446bb46de9789e7241ee44.png)  
 # Baby Shulker: Volatile Levitation Bullets
-The Baby Shulker shoots haphazard bullets that inflict the Volatile Leviation effect for a few seconds.  
+The Baby Shulker shoots haphazard bullets that inflict the Volatile Levitation effect for a few seconds.  
 ![](https://i.gyazo.com/f548662b420affe82afa57f204c6bdd9.png)  
 # Baby Skeleton: Potion Effect Arrows
 The Baby Skeleton spawns with a random potion effect (nausea, poison, wither, blindness, or slowness) inflicting it and its arrows. The effect that the Baby Skeleton has can be seen by the colored particles it and its arrows give off. You will be inflicted with its effect if you attack the skeleton or if you touch one of its arrows.   
